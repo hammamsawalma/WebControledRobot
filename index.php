@@ -202,7 +202,7 @@
 <?php
 
 function clean(){
-	shell_exec("sudo python ./RobotCarPython/STOP.py");
+	shell_exec("sudo python ./PythonScripts/STOP.py");
 	shell_exec("sudo pkill -9 -f FORWARD90.py");
 	shell_exec("sudo pkill -9 -f FORWARD50.py");
 	shell_exec("sudo pkill -9 -f FORWARD30.py");
